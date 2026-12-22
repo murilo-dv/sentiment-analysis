@@ -30,7 +30,7 @@ opt_einsum==3.4.0
 optree==0.17.0
 packaging==25.0
 protobuf==4.25.8
-Pygments==2.19.2
+Pygments==2.20.0
 regex==2025.9.18
 requests==2.32.5
 rich==14.1.0
